@@ -1,0 +1,209 @@
+.checkout {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 3rem 2rem;
+}
+
+.checkout__header {
+  margin-bottom: 2.5rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.checkout__title { font-size: 2rem; }
+
+.checkout__form {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+.checkout__section {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.checkout__section-title {
+  font-size: 1rem;
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.checkout__row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+@media (max-width: 500px) { .checkout__row { grid-template-columns: 1fr; } }
+
+.checkout__field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.checkout__field label {
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+}
+
+.checkout__field input {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.7rem 0.9rem;
+  color: var(--text);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.95rem;
+  transition: border-color 0.2s;
+  outline: none;
+}
+
+.checkout__field input:focus { border-color: var(--accent); }
+.checkout__field input::placeholder { color: var(--text-muted); opacity: 0.5; }
+
+.checkout__error {
+  font-size: 0.75rem;
+  color: var(--danger);
+}
+
+.checkout__error--submit {
+  text-align: center;
+  font-size: 0.85rem;
+  padding: 0.75rem;
+  border: 1px solid var(--danger);
+  border-radius: var(--radius);
+}
+
+.checkout__items {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.checkout__item-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  padding: 0.4rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.checkout__item-row em {
+  font-style: normal;
+  color: var(--text-muted);
+}
+
+.checkout__item-row--total {
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--text);
+  border-bottom: none;
+  padding-top: 0.75rem;
+}
+
+.checkout__submit {
+  background: var(--accent);
+  color: #000;
+  padding: 0.9rem;
+  font-size: 0.88rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  border-radius: var(--radius);
+  transition: background 0.2s, opacity 0.2s;
+  width: 100%;
+}
+
+.checkout__submit:hover:not(:disabled) { background: var(--accent-light); }
+.checkout__submit:disabled { opacity: 0.5; cursor: not-allowed; }
+
+/* Success screen */
+.checkout__success {
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 4rem 2rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.checkout__success-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: var(--success);
+  color: #000;
+  font-size: 1.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.checkout__success h2 {
+  font-size: 1.75rem;
+  color: var(--text);
+}
+
+.checkout__success p { color: var(--text-muted); font-size: 0.92rem; }
+
+.checkout__order-id {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  width: 100%;
+}
+
+.checkout__order-id span {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--text-muted);
+}
+
+.checkout__order-id code {
+  font-size: 0.85rem;
+  color: var(--accent);
+  word-break: break-all;
+  font-family: monospace;
+}
+
+.checkout__success-note {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.checkout__success-note strong { color: var(--text); }
+
+.checkout__home-btn {
+  margin-top: 0.5rem;
+  padding: 0.75rem 2rem;
+  background: var(--accent);
+  color: #000;
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  border-radius: var(--radius);
+  transition: background 0.2s;
+}
+
+.checkout__home-btn:hover { background: var(--accent-light); }
